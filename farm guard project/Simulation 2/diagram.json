@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "author": "FarmGuard Team03",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-xiao-esp32-s3", "id": "xiao", "top": 10.17, "left": 23.38, "attrs": {} },
+    { "type": "wokwi-led", "id": "led1", "top": -80, "left": 200, "attrs": { "color": "red" } },
+    { "type": "wokwi-pushbutton", "id": "btn1", "top": 80, "left": 200, "attrs": {} },
+    { "type": "wokwi-dht22", "id": "dht1", "top": -80, "left": -200, "attrs": {} },
+    { "type": "wokwi-potentiometer", "id": "pot1", "top": 80, "left": -200, "attrs": {} },
+    { "type": "wokwi-hc-sr04", "id": "ultra1", "top": 200, "left": 0, "attrs": {} },
+    { "type": "wokwi-relay-module", "id": "relay1", "top": 0, "left": 250, "attrs": {} }
+  ],
+  "connections": [
+    ["led1:A", "xiao:D10", "green", ["v0"]],
+    ["led1:C", "xiao:GND", "green", ["v0"]],
+
+    ["dht1:VCC", "xiao:3V3", "red", ["v0"]],
+    ["dht1:GND", "xiao:GND", "black", ["v0"]],
+    ["dht1:SDA", "xiao:D2", "green", ["v0"]],
+
+    ["pot1:VCC", "xiao:3V3", "red", ["v0"]],
+    ["pot1:GND", "xiao:GND", "black", ["v0"]],
+    ["pot1:SIG", "xiao:D0", "green", ["v0"]],
+
+    ["ultra1:VCC", "xiao:3V3", "red", ["v0"]],
+    ["ultra1:GND", "xiao:GND", "black", ["v0"]],
+    ["ultra1:TRIG", "xiao:D3", "green", ["v0"]],
+    ["ultra1:ECHO", "xiao:D4", "green", ["v0"]],
+
+    ["relay1:VCC", "xiao:3V3", "red", ["h0"]],
+    ["relay1:GND", "xiao:GND", "black", ["v0"]],
+    ["relay1:IN", "xiao:D8", "green", ["h0"]],
+
+    ["btn1:1.l", "xiao:D1", "green", ["h0"]],
+    ["btn1:2.l", "xiao:GND", "green", ["h0"]]
+  ],
+  "dependencies": {}
+}

@@ -1,0 +1,7 @@
+# Wokwi Configuration File
+# Reference: https://docs.wokwi.com/vscode/project-config
+
+[wokwi]
+version = 1
+firmware = '.pio/build/seeed_xiao_esp32s3/firmware.bin'
+elf = '.pio/build/seeed_xiao_esp32s3/firmware.elf'
